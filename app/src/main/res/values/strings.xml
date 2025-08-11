@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SalarUyuni</string>
+    <string name="salar">Salar</string>
+    <string name="password">Contraseña</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="nombre_de_usuario">Nombre de usuario</string>
+    <string name="inicio_de_sesi_n">Inicio de Sesión</string>
+    <string name="olvidaste_tu_contrase_a">¿Olvidaste tu contraseña?</string>
+</resources>
