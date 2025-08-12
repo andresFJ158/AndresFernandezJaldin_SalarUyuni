@@ -12,6 +12,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.SalarUyuni">
         <activity
+            android:name=".ListAcitity"
+            android:exported="false" />
+        <activity
+            android:name=".RecoverPassActivity"
+            android:exported="false" />
+        <activity
+            android:name=".VerifyActivity"
+            android:exported="false" />
+        <activity
             android:name=".SplashActivity"
             android:exported="false" />
         <activity
